@@ -113,7 +113,12 @@
     "notes": "",
     "protein": "pork",
     "carbBase": "spaghetti",
-    "ingredients": [],
+    "ingredients": [
+      "Pork & beef/veal meatballs",
+      "Passata for sauce",
+      "Italian herbs",
+      "Spaghetti"
+    ],
     "status": "planned",
     "day": "Wed",
     "rating": null,
