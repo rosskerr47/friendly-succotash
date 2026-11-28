@@ -40,7 +40,7 @@
     ],
     "status": "planned",
     "addedDate": "2026-10-10T01:44:08.104Z",
-    "day": "Thu"
+    "day": null
   },
   {
     "id": "id-mtxjybdb-7oe6gb",
@@ -773,8 +773,8 @@
       "1 tsp freshly ground black pepper",
       "1/8 tsp fish sauce"
     ],
-    "status": "idea",
-    "day": null,
+    "status": "planned",
+    "day": "Thu",
     "rating": null,
     "feedback": "",
     "addedDate": "2026-09-12",
