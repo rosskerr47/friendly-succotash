@@ -115,7 +115,7 @@
     "carbBase": "spaghetti",
     "ingredients": [],
     "status": "planned",
-    "day": "Thu",
+    "day": "Wed",
     "rating": null,
     "feedback": "",
     "addedDate": "2026-09-08",
@@ -219,7 +219,7 @@
       "basil leaves, to serve (optional)"
     ],
     "status": "planned",
-    "day": "Wed",
+    "day": null,
     "rating": null,
     "feedback": "",
     "addedDate": "2026-09-08",
