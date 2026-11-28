@@ -7,9 +7,9 @@
     "protein": "",
     "makeAhead": false,
     "ingredients": [],
-    "status": "planned",
+    "status": "idea",
     "addedDate": "2026-10-10T01:45:37.420Z",
-    "day": "Thu"
+    "day": null
   },
   {
     "id": "id-mv1qdx2g-327j11",
@@ -38,9 +38,9 @@
       "▢ 2 tbsp panko breadcrumbs",
       "▢ Olive oil spray"
     ],
-    "status": "planned",
+    "status": "idea",
     "addedDate": "2026-10-10T01:44:08.104Z",
-    "day": "Mon"
+    "day": null
   },
   {
     "id": "id-mtxjybdb-7oe6gb",
@@ -54,7 +54,7 @@
     ],
     "status": "planned",
     "addedDate": "2026-09-11T22:53:15.407Z",
-    "day": null
+    "day": "Sun"
   },
   {
     "id": "id-mtxi8x6k-v9zfe8",
@@ -66,9 +66,9 @@
       "Butterfly chicken",
       "Vegetables"
     ],
-    "status": "planned",
+    "status": "idea",
     "addedDate": "2026-09-11T22:05:31.004Z",
-    "day": "Sun",
+    "day": null,
     "makeAhead": false
   },
   {
@@ -218,8 +218,8 @@
       "2 x 125 g fresh buffalo mozzarella balls, cut into thick slices",
       "basil leaves, to serve (optional)"
     ],
-    "status": "idea",
-    "day": null,
+    "status": "planned",
+    "day": "Wed",
     "rating": null,
     "feedback": "",
     "addedDate": "2026-09-08",
@@ -429,8 +429,8 @@
       "4 radishes, very finely sliced into rounds",
       "5 spring onions, very finely sliced"
     ],
-    "status": "idea",
-    "day": null,
+    "status": "planned",
+    "day": "Thu",
     "rating": null,
     "feedback": "",
     "addedDate": "2026-09-08",
@@ -448,8 +448,8 @@
       "Packet rice",
       "Vegetables"
     ],
-    "status": "planned",
-    "day": "Wed",
+    "status": "idea",
+    "day": null,
     "rating": null,
     "feedback": "",
     "addedDate": "2026-09-08",
@@ -480,8 +480,8 @@
       "50 g (1/2 cup) freshly grated parmesan, plus extra to garnish",
       "1 tablespoon chopped flat-leaf parsley"
     ],
-    "status": "idea",
-    "day": null,
+    "status": "planned",
+    "day": "Mon",
     "rating": null,
     "feedback": "",
     "addedDate": "2026-09-12",
@@ -566,7 +566,7 @@
       "1/4 teaspoon freshly ground black pepper",
       "300 g (4 cups) finely shredded green cabbage"
     ],
-    "status": "planned",
+    "status": "idea",
     "day": null,
     "rating": null,
     "feedback": "",
@@ -773,7 +773,7 @@
       "1 tsp freshly ground black pepper",
       "1/8 tsp fish sauce"
     ],
-    "status": "planned",
+    "status": "idea",
     "day": null,
     "rating": null,
     "feedback": "",
@@ -801,7 +801,7 @@
       "red chilli, deseeded (if desired) and finely sliced (optional)",
       "tomato wedges and cucumber chunks (optional)"
     ],
-    "status": "planned",
+    "status": "idea",
     "day": null,
     "rating": null,
     "feedback": "",
@@ -889,7 +889,7 @@
       "1 tsp sesame seeds",
       "chilli oil (optional)"
     ],
-    "status": "planned",
+    "status": "idea",
     "day": null,
     "rating": null,
     "feedback": "",
@@ -925,7 +925,7 @@
       "freezer-friendly mashed potatoes",
       "creamy garlic cucumber salad (not dairy free)"
     ],
-    "status": "planned",
+    "status": "idea",
     "day": null,
     "rating": null,
     "feedback": "",
